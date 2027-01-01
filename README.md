@@ -3,6 +3,6 @@
 A simple tool that adds 16:9 resolutions to Call of Duty
 <br>
 <br>
-# Instructions
+Instructions
 1. Move "CoD_16x9.exe" to your game's folder (ex: C:/Program Files (x86)/Steam/steamapps/common/Call of Duty)
 2. Open "CoD_16x9.exe" and follow instructions given in the tool
